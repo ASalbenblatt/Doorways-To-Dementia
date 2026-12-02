@@ -5,7 +5,7 @@ import pygame
 
 pygame.init()
 screenFlags = pygame.FULLSCREEN
-screen = pygame.display.set_mode((0, 0), screenFlags)
+screen = pygame.display.set_mode((0, 0))
 timer = pygame.time.Clock()
 frameRate:Final = 60
 width:Final = screen.get_width()
